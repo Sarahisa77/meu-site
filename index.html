@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Unhas da Valentim</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Unhas da Valentim</h1>
+        <p>Agende seu horário com a Isa Valentim para transformar suas unhas!</p>
+    </header>
+
+    <main>
+        <section id="agendamento">
+            <h2>Agende seu horário:</h2>
+            <form id="form-agendamento">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="data">Data:</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <button type="submit">Agendar</button>
+            </form>
+        </section>
+
+        <section id="confirmacao">
+            <p id="mensagem-confirmacao" class="escondido"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Unhas da Valentim | Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
